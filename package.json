@@ -1,0 +1,21 @@
+{
+  "name": "kebab-house-ordering",
+  "version": "1.0.0",
+  "description": "ServiceHub project (CSE362c): restaurant ordering system with checkout, staff dashboard and persistent JSON database.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --test \"test/*.test.js\"",
+    "evidence": "node scripts/collect-evidence.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
+}
